@@ -1,0 +1,15 @@
+<root>
+  <greeting>Hello</greeting>
+  <pi>3.14159e0</pi>
+  <avogadro>6.022e23</avogadro>
+  <tiny>1.5E-10</tiny>
+  <emoji_name>café</emoji_name>
+  <special>Tom &amp; Jerry &lt;rivals&gt;</special>
+  <empty_array>
+  </empty_array>
+  <flags>
+    <item>true</item>
+    <item>false</item>
+    <item/>
+  </flags>
+</root>

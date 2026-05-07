@@ -1,0 +1,14 @@
+{
+  "store": {
+    "name": "Tech & Gadgets",
+    "open": true,
+    "rating": 4.5,
+    "address": null,
+    "tags": ["electronics", "computers", "phones"],
+    "products": [
+      { "id": 1, "title": "Laptop", "price": 999.99, "inStock": true },
+      { "id": 2, "title": "Phone",  "price": 499.00, "inStock": false },
+      { "id": 3, "title": "Tablet", "price": null,   "inStock": true }
+    ]
+  }
+}

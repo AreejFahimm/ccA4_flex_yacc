@@ -1,0 +1,10 @@
+{
+  "greeting": "\u0048\u0065\u006C\u006C\u006F",
+  "pi": 3.14159e0,
+  "avogadro": 6.022e23,
+  "tiny": 1.5E-10,
+  "emoji_name": "caf\u00E9",
+  "special": "Tom & Jerry <rivals>",
+  "empty_array": [],
+  "flags": [true, false, null]
+}
